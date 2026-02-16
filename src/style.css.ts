@@ -6,6 +6,9 @@ const bottomBtn = style({
   width: '100%',
   padding: '12px',
   bottom: 0,
+  display: 'flex',
+  flexDirection: 'column',
+  gap: '8px',
 });
 
 const container = style({
@@ -15,13 +18,28 @@ const container = style({
   gap: '1rem',
 });
 
-const box = style({
+const boxHb = style({
   display: 'flex',
-  padding: '1rem',
+  paddingTop: '24px',
   flexDirection: 'column',
-  gap: '1rem',
+  textAlign: 'center',
+  alignItems: 'center',
   borderRadius: '1rem',
-  backgroundColor: '#F3F4F5',
+  backgroundColor: '#96D0FF',
+  marginTop: '1rem',
+  overflow: 'hidden',
+  position: 'relative',
+  zIndex: 1,
+});
+const boxUnderHb = style({
+  display: 'flex',
+  padding: '33px 1rem 8px',
+  flexDirection: 'column',
+  textAlign: 'center',
+  alignItems: 'center',
+  borderRadius: '0 0 1rem 1rem',
+  backgroundColor: '#F4F5F6',
+  marginTop: '-2rem',
 });
 
 const row = style({
@@ -30,16 +48,65 @@ const row = style({
   justifyContent: 'space-between',
 });
 
-const switchItem = style({});
+const sliderContainer = style({
+  width: '212px',
+});
+const sliderBox = style({
+  display: 'flex',
+  flexDirection: 'column',
+  gap: '1rem',
+  paddingBottom: '1rem',
+  borderRadius: '12px',
+  backgroundColor: '#e4f0ff',
+  width: '100%',
+  marginTop: '60px',
+  textAlign: 'center',
+  alignItems: 'center',
+  minHeight: '124px',
+});
 
-globalStyle(`${switchItem} > span > span:first-child`, {
-  fontWeight: 500,
+const stepStyle = style({});
+globalStyle(`${stepStyle} > div > div > div[class^="_option_"]`, {
+  backgroundColor: '#EF3124',
+  color: 'var(--color-light-text-primary-inverted)',
+});
+
+const rowSb = style({
+  display: 'flex',
+  justifyContent: 'space-between',
+  alignItems: 'center',
+  gap: '8px',
+});
+
+const bannerAccount = style({
+  padding: '1rem',
+  backgroundColor: '#F5F5F8',
+  borderRadius: '1rem',
+  display: 'flex',
+  alignItems: 'center',
+  gap: '1rem',
+  marginTop: '6px',
+});
+
+const stockBox = style({
+  padding: '1rem',
+  borderRadius: '12px',
+  display: 'flex',
+  flexDirection: 'column',
+  gap: '1rem',
+  backgroundColor: '#FFFFFF',
 });
 
 export const appSt = {
   bottomBtn,
   container,
-  box,
+  boxHb,
   row,
-  switchItem,
+  boxUnderHb,
+  sliderContainer,
+  sliderBox,
+  stepStyle,
+  rowSb,
+  bannerAccount,
+  stockBox,
 };
