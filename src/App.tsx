@@ -128,7 +128,6 @@ export const App = () => {
           .map(slot => `${stocks.find(stock => stock.ticker === slot.ticker)?.name || slot.ticker}: ${slot.lots}`)
           .join('; ') || 'none',
     }).then(() => {
-      LS.setItem(LSKeys.ShowThx, true);
       setThx(true);
       setLoading(false);
     });
@@ -235,6 +234,7 @@ export const App = () => {
               submit();
             }}
             loading={loading}
+            disabled={stockSlots.length === 0}
           >
             Добавить в портфель
           </Button>
